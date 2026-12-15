@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURÉLIA — An intimate contemporary fine-dining destination celebrating seasonal terroir, tasting menus, rare cellar vintages, and timeless culinary craft.">
+  <meta name="keywords" content="fine dining, luxury restaurant, tasting menu, Michelin style dining, chef's table, A5 wagyu, gastronomy">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="AURÉLIA | Haute Gastronomie &amp; Tasting Room">
+  <meta property="og:description" content="Experience contemporary fine dining crafted with rare seasonal ingredients, architectural plating, and curated cellar pairings.">
+  <meta property="og:type" content="website">
+  <title>AURÉLIA — Haute Gastronomie &amp; Contemporary Fine Dining</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Luxury Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "AURÉLIA",
+    "servesCuisine": "Contemporary Haute Cuisine",
+    "priceRange": "$$$$",
+    "telephone": "+1-212-555-0194",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "214 Mercer Street",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10012",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
+        "opens": "17:30",
+        "closes": "22:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday"],
+        "opens": "17:00",
+        "closes": "23:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "17:00",
+        "closes": "21:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="is-loading">
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Elegant Loading Screen -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading AURÉLIA experience">
+    <div class="preloader-inner">
+      <div class="preloader-crest">
+        <img src="assets/icons/crest.svg" alt="" width="76" height="76" aria-hidden="true">
+      </div>
+      <p class="preloader-brand">AURÉLIA</p>
+      <p class="preloader-sub">Haute Gastronomie</p>
+      <div class="preloader-line" aria-hidden="true">
+        <span class="preloader-progress"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="AURÉLIA Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1"/>
+            <path d="M18 8L25.5 26H23.1L21.3 21.4H14.7L12.9 26H10.5L18 8ZM20.5 19.4L18 13.1L15.5 19.4H20.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AURÉLIA</span>
+          <span class="brand-origin">New York</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#specials" class="nav-link">Chef's Special</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservation" class="btn btn-gold-outline btn-sm header-cta">Book a Table</a>
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-backdrop" data-close-drawer></div>
+      <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <div class="mobile-drawer-header">
+          <span class="brand-name">AURÉLIA</span>
+          <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#menu" class="mobile-nav-link">Our Menu</a></li>
+          <li><a href="#specials" class="mobile-nav-link">Chef's Special</a></li>
+          <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="#reservation" class="btn btn-gold btn-full mobile-nav-link">Reserve Your Table</a>
+          <p class="mobile-hours">Tue – Sun · Dinner Service from 17:00</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="home" class="hero" aria-label="Welcome to AURÉLIA">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/images/hero-dining.jpg"
+          alt="Signature Michelin-inspired tasting course plated on dark obsidian stone at AURÉLIA"
+          class="hero-bg-img"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-ambient-glow"></div>
+      </div>
+
+      <!-- Subtle Floating Decorative Elements -->
+      <div class="floating-ornaments" aria-hidden="true">
+        <span class="ornament-dot ornament-dot-1"></span>
+        <span class="ornament-dot ornament-dot-2"></span>
+        <span class="ornament-dot ornament-dot-3"></span>
+        <span class="ornament-diamond ornament-diamond-1"></span>
+        <span class="ornament-diamond ornament-diamond-2"></span>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow hero-animate" data-delay="1">
+          <span class="eyebrow-line"></span>
+          Haute Gastronomie · SoHo, New York
+          <span class="eyebrow-line"></span>
+        </p>
+
+        <h1 class="hero-title hero-animate" data-delay="2">
+          An Intimate Symphony of
+          <span class="text-gold-italic">Fire, Terroir &amp; Grace</span>
+        </h1>
+
+        <p class="hero-tagline hero-animate" data-delay="3">
+          Where rare micro-seasonal harvests meet centuries-old French technique and quiet candlelit theatre.
+        </p>
+
+        <div class="hero-actions hero-animate" data-delay="4">
+          <a href="#menu" class="btn btn-gold">
+            <span>Explore Menu</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </a>
+          <a href="#reservation" class="btn btn-gold-outline">
+            <span>Book a Table</span>
+          </a>
+        </div>
+
+        <div class="hero-meta hero-animate" data-delay="5">
+          <div class="hero-meta-item">
+            <span class="meta-label">Tasting Salon</span>
+            <span class="meta-value">Eleven Seasonal Courses</span>
+          </div>
+          <span class="meta-sep" aria-hidden="true"></span>
+          <div class="hero-meta-item">
+            <span class="meta-label">Cellar Collection</span>
+            <span class="meta-value">2,400 Rare Vintages</span>
+          </div>
+          <span class="meta-sep" aria-hidden="true"></span>
+          <div class="hero-meta-item">
+            <span class="meta-label">Evening Seating</span>
+            <span class="meta-value">Tue – Sun · 17:00 – 23:30</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Us">
+        <span class="scroll-label">Scroll</span>
+        <span class="scroll-track" aria-hidden="true">
+          <span class="scroll-thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ==================== 2. ABOUT US SECTION ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-visuals reveal" data-reveal="left">
+          <div class="about-frame-primary">
+            <img
+              src="assets/images/about-interior.jpg"
+              alt="Candlelit luxury dining room at AURÉLIA with velvet banquettes and brushed champagne gold sconces"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="frame-gold-corner" aria-hidden="true"></div>
+          </div>
+          <div class="about-frame-secondary float-gentle">
+            <img
+              src="assets/images/about-chef.jpg"
+              alt="Executive Chef delicately plating a course with precision tweezers"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <div class="about-badge">
+            <span class="badge-year">Est. 2018</span>
+            <span class="badge-caption">Three-Star Culinary Standard</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal" data-reveal="right">
+          <span class="section-eyebrow">Our Philosophy</span>
+          <h2 class="section-title">
+            Crafted in Silence,<br>
+            <span class="text-gold-italic">Remembered for Years</span>
+          </h2>
+          <img src="assets/icons/ornament.svg" alt="" class="section-ornament" width="160" height="16" aria-hidden="true">
+
+          <p class="lead-paragraph">
+            Behind an unmarked obsidian façade on Mercer Street, <strong>AURÉLIA</strong> invites thirty-six guests each evening into a sanctuary of unhurried gastronomy.
+          </p>
+          <p class="body-paragraph">
+            Led by Executive Chef Henri Moreau, our kitchen pairs coastal line-caught seafood, heritage pasture cuts, and biodynamic Hudson Valley botanicals with the precision of classical Parisian reductions and subtle Japanese umami. Every plate arrives as a deliberate study in temperature, texture, and restraint.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span class="pillar-number">36</span>
+              <span class="pillar-label">Intimate Seats</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-number">11</span>
+              <span class="pillar-label">Tasting Courses</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-number">42</span>
+              <span class="pillar-label">Artisan Producers</span>
+            </div>
+          </div>
+
+          <div class="chef-signature-row">
+            <div class="chef-sign-info">
+              <p class="chef-quote">“True luxury never shouts; it lingers gently on the palate long after the final candle fades.”</p>
+              <p class="chef-attribution">— Henri Moreau, Chef-Patron</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. OUR MENU SECTION ==================== -->
+    <section id="menu" class="section menu-section section-alt">
+      <div class="container">
+        <header class="section-header reveal" data-reveal="up">
+          <span class="section-eyebrow">Seasonal Carte</span>
+          <h2 class="section-title">Our Curated <span class="text-gold-italic">Menu</span></h2>
+          <p class="section-subtitle">
+            Each dish is composed daily around morning harvest deliveries and paired with bespoke cellar selections.
+          </p>
+        </header>
+
+        <!-- Interactive Category Filtering -->
+        <div class="menu-filters reveal" data-reveal="up" role="tablist" aria-label="Menu Categories">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Courses</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="starters">Starters</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="mains">Main Course</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="desserts">Desserts</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="beverages">Beverages</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Starters -->
+          <article class="menu-card reveal" data-category="starters" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/starter-scallop.jpg" alt="Caramelized Hokkaido Scallop with Oscietra caviar" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Hokkaido Scallop &amp; Oscietra</h3>
+                <span class="menu-dish-price">$44</span>
+              </div>
+              <p class="menu-dish-desc">Pan-seared diver scallop, smoked cauliflower silk, champagne beurre blanc, and Imperial caviar pearls.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Gluten-Free</span>
+                <span class="pairing-note">Pairing: Chablis Grand Cru</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="starters" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/starter-tartare.jpg" alt="Bluefin Tuna Tartare with black truffle and squid ink tuile" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Bluefin Toro &amp; Black Truffle</h3>
+                <span class="menu-dish-price">$48</span>
+              </div>
+              <p class="menu-dish-desc">Hand-cut belly tartare, shaved Périgord truffle, yuzu-avocado emulsion, and crisp squid-ink lace.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Signature</span>
+                <span class="pairing-note">Pairing: Junmai Daiginjo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="starters" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/starter-foie.jpg" alt="Torched Foie Gras Terrine with caramelized fig" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Starter</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Foie Gras &amp; Caramelized Fig</h3>
+                <span class="menu-dish-price">$42</span>
+              </div>
+              <p class="menu-dish-desc">Torched Hudson Valley duck terrine, black mission fig compote, aged Modena pearls, warm brioche.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Classic</span>
+                <span class="pairing-note">Pairing: Sauternes 2014</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Main Course -->
+          <article class="menu-card reveal" data-category="mains" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/main-wagyu.jpg" alt="A5 Miyazaki Wagyu Tenderloin with black truffle jus" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">A5 Miyazaki Wagyu</h3>
+                <span class="menu-dish-price">$135</span>
+              </div>
+              <p class="menu-dish-desc">Binchotan-kissed tenderloin, charred shallot mille-feuille, bone marrow emulsion, and black truffle jus.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Chef's Cut</span>
+                <span class="pairing-note">Pairing: Pauillac Reserve</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="mains" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/main-lobster.jpg" alt="Butter-poached Atlantic Lobster with saffron beurre blanc" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Butter-Poached Maine Lobster</h3>
+                <span class="menu-dish-price">$98</span>
+              </div>
+              <p class="menu-dish-desc">Slow-poached tail, Iranian saffron emulsion, coastal sea asparagus, finger lime, and Ossetra caviar.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Gluten-Free</span>
+                <span class="pairing-note">Pairing: Meursault 1er Cru</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desserts -->
+          <article class="menu-card reveal" data-category="desserts" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/dessert-tart.jpg" alt="Meyer Lemon and Honey Mille-Feuille pastry" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Dessert</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Wildflower Honey Mille-Feuille</h3>
+                <span class="menu-dish-price">$30</span>
+              </div>
+              <p class="menu-dish-desc">Caramelized inverted puff pastry, Meyer lemon curd, saffron Chantilly, spun amber sugar crown.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Vegetarian</span>
+                <span class="pairing-note">Pairing: Tokaji Aszú 6 Puttonyos</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="desserts" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/dessert-pear.jpg" alt="Champagne-poached Anjou Pear with cardamom sablé" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Dessert</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Champagne-Poached Anjou Pear</h3>
+                <span class="menu-dish-price">$28</span>
+              </div>
+              <p class="menu-dish-desc">Saffron caramel glaze, green cardamom sablé Breton, whipped mascarpone quenelle, delicate sugar veil.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">Seasonal</span>
+                <span class="pairing-note">Pairing: Moscato d'Asti</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Beverages -->
+          <article class="menu-card reveal" data-category="beverages" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/beverage-champagne.jpg" alt="Vintage Blanc de Blancs Champagne in crystal flute" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Beverage</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Cuvée Salon Blanc de Blancs</h3>
+                <span class="menu-dish-price">$65</span>
+              </div>
+              <p class="menu-dish-desc">Single-vineyard Le Mesnil Chardonnay poured by Coravin; notes of chalk, brioche, and white blossom.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">150ml Pour</span>
+                <span class="pairing-note">Côte des Blancs, 2013</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="beverages" data-reveal="up">
+            <div class="menu-card-media">
+              <img src="assets/images/about-interior.jpg" alt="Sommelier Grand Cru Cellar Pairing Flight in candlelit dining room" loading="lazy" decoding="async">
+              <span class="menu-category-tag">Beverage</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-dish-title">Sommelier Grand Cru Flight</h3>
+                <span class="menu-dish-price">$145</span>
+              </div>
+              <p class="menu-dish-desc">Five curated cellar pours spanning Côte de Nuits, Barolo, and vintage Champagne, or zero-proof botanical infusions.</p>
+              <div class="menu-card-meta">
+                <span class="dietary-badge">5-Glass Pairing</span>
+                <span class="pairing-note">Zero-Proof Edition Available</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CHEF'S SPECIAL SECTION ==================== -->
+    <section id="specials" class="section specials-section">
+      <div class="container">
+        <header class="section-header reveal" data-reveal="up">
+          <span class="section-eyebrow">Chef's Signatures</span>
+          <h2 class="section-title">Masterpieces from the <span class="text-gold-italic">Tasting Counter</span></h2>
+          <p class="section-subtitle">
+            Rare culinary compositions prepared in strictly limited nightly allocations.
+          </p>
+        </header>
+
+        <div class="specials-showcase">
+          <!-- Special 1 -->
+          <article class="special-feature reveal" data-reveal="up">
+            <div class="special-media-wrap">
+              <img
+                src="assets/images/main-wagyu.jpg"
+                alt="A5 Miyazaki Wagyu with 24k gold leaf and black Périgord truffle jus"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="special-number" aria-hidden="true">01</span>
+            </div>
+            <div class="special-details">
+              <span class="special-tag">Signature Entrée · Limited Allocation</span>
+              <h3 class="special-title">A5 Miyazaki Wagyu &amp; Black Périgord Truffle</h3>
+              <p class="special-desc">
+                Seared over white Kishu binchotan charcoal to achieve a delicate crust while preserving butter-soft marbling within. Finished tableside with roasted bone marrow emulsion, black truffle jus, and a whisper of 24-karat gold leaf.
+              </p>
+              <ul class="special-highlights">
+                <li><strong>Origin:</strong> Miyazaki Prefecture, Japan (BMS 12)</li>
+                <li><strong>Accompaniment:</strong> Confit shallot tartlet &amp; smoked sea salt</li>
+                <li><strong>Sommelier Pairing:</strong> Château Pichon Longueville Comtesse, 2015</li>
+              </ul>
+              <div class="special-footer">
+                <span class="special-price">$135 <small>À la carte · Included in Tasting</small></span>
+                <a href="#reservation" class="btn btn-gold-outline btn-sm">Reserve This Course</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Special 2 -->
+          <article class="special-feature special-feature-reverse reveal" data-reveal="up">
+            <div class="special-media-wrap">
+              <img
+                src="assets/images/main-lobster.jpg"
+                alt="Butter-poached Atlantic lobster with saffron beurre blanc and Ossetra caviar"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="special-number" aria-hidden="true">02</span>
+            </div>
+            <div class="special-details">
+              <span class="special-tag">Coastal Highlight · Sommelier's Choice</span>
+              <h3 class="special-title">Poached Atlantic Lobster &amp; Ossetra Caviar</h3>
+              <p class="special-desc">
+                Cold-water Maine lobster tail gently poached in cultured Normandy butter and warm Iranian saffron threads, crowned with generous Royal Ossetra caviar and coastal sea fennel for bright oceanic salinity.
+              </p>
+              <ul class="special-highlights">
+                <li><strong>Technique:</strong> 56°C low-temperature butter infusion</li>
+                <li><strong>Accompaniment:</strong> Crisp coral tuile &amp; Meyer lemon oil</li>
+                <li><strong>Sommelier Pairing:</strong> Domaine Roulot Meursault, 2019</li>
+              </ul>
+              <div class="special-footer">
+                <span class="special-price">$98 <small>À la carte · Included in Tasting</small></span>
+                <a href="#reservation" class="btn btn-gold-outline btn-sm">Reserve This Course</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. GALLERY SECTION ==================== -->
+    <section id="gallery" class="section gallery-section section-alt">
+      <div class="container">
+        <header class="section-header reveal" data-reveal="up">
+          <span class="section-eyebrow">Visual Journal</span>
+          <h2 class="section-title">Atmosphere &amp; <span class="text-gold-italic">Artistry</span></h2>
+          <p class="section-subtitle">
+            Step inside the candlelit dining salon and explore intimate studies from our seasonal kitchen.
+          </p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/about-interior.jpg"
+              data-lightbox-title="The Candlelit Main Salon"
+              data-lightbox-caption="Thirty-six seats framed in dark walnut, obsidian marble, and brushed champagne gold."
+              aria-label="Enlarge photograph: The Candlelit Main Salon"
+            >
+              <img src="assets/images/about-interior.jpg" alt="Candlelit Main Dining Salon at AURÉLIA" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Interior</span>
+                <span class="gallery-caption">The Candlelit Main Salon</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/hero-dining.jpg"
+              data-lightbox-title="Nocturne Tasting Plate"
+              data-lightbox-caption="Artisanal stoneware presentation from our eleven-course winter tasting."
+              aria-label="Enlarge photograph: Nocturne Tasting Plate"
+            >
+              <img src="assets/images/hero-dining.jpg" alt="Nocturne Tasting Plate" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Tasting</span>
+                <span class="gallery-caption">Nocturne Tasting Plate</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/about-chef.jpg"
+              data-lightbox-title="Precision at the Pass"
+              data-lightbox-caption="Chef Henri Moreau finishing each plate under warm pass spotlighting."
+              aria-label="Enlarge photograph: Precision at the Pass"
+            >
+              <img src="assets/images/about-chef.jpg" alt="Chef plating with tweezers at the kitchen pass" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Kitchen</span>
+                <span class="gallery-caption">Precision at the Pass</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/starter-scallop.jpg"
+              data-lightbox-title="Hokkaido Scallop Silk"
+              data-lightbox-caption="Caramelized scallop resting over champagne caviar beurre blanc."
+              aria-label="Enlarge photograph: Hokkaido Scallop Silk"
+            >
+              <img src="assets/images/starter-scallop.jpg" alt="Hokkaido Scallop with caviar" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Starter</span>
+                <span class="gallery-caption">Hokkaido Scallop Silk</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/dessert-tart.jpg"
+              data-lightbox-title="Wildflower Honey Mille-Feuille"
+              data-lightbox-caption="Crisp caramelized pastry layered with saffron Chantilly and spun amber sugar."
+              aria-label="Enlarge photograph: Wildflower Honey Mille-Feuille"
+            >
+              <img src="assets/images/dessert-tart.jpg" alt="Wildflower Honey Mille-Feuille pastry dessert" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Patisserie</span>
+                <span class="gallery-caption">Wildflower Honey Mille-Feuille</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-item-wide reveal" data-reveal="up">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-lightbox-src="assets/images/beverage-champagne.jpg"
+              data-lightbox-title="Vintage Champagne Salon"
+              data-lightbox-caption="Single-vineyard Le Mesnil pours served beside chilled crystal in our evening bar."
+              aria-label="Enlarge photograph: Vintage Champagne Salon"
+            >
+              <img src="assets/images/beverage-champagne.jpg" alt="Vintage Blanc de Blancs Champagne beside crystal ice bucket" loading="lazy" decoding="async">
+              <figcaption class="gallery-overlay">
+                <span class="gallery-cat">Bar &amp; Cellar</span>
+                <span class="gallery-caption">Vintage Champagne Salon</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. RESERVATION SECTION ==================== -->
+    <section id="reservation" class="section reservation-section">
+      <div class="container reservation-grid">
+        <div class="reservation-info reveal" data-reveal="left">
+          <span class="section-eyebrow">Evening Bookings</span>
+          <h2 class="section-title">Reserve Your <span class="text-gold-italic">Table</span></h2>
+          <img src="assets/icons/ornament.svg" alt="" class="section-ornament" width="160" height="16" aria-hidden="true">
+
+          <p class="body-paragraph">
+            We welcome reservations up to sixty days in advance for both our main candlelit dining room and the six-seat Chef’s Kitchen Counter.
+          </p>
+
+          <div class="seating-tiers">
+            <div class="tier-card">
+              <h3>Main Dining Salon</h3>
+              <p>Intimate banquette and linen-draped tables with full eleven-course or à la carte service.</p>
+            </div>
+            <div class="tier-card">
+              <h3>Chef’s Counter</h3>
+              <p>Six coveted seats overlooking the open pass with direct interaction and bespoke pairings.</p>
+            </div>
+          </div>
+
+          <p class="reservation-policy">
+            <strong>Attire &amp; Notes:</strong> Smart evening elegance is kindly requested. Please note any allergies when requesting a table.
+          </p>
+        </div>
+
+        <div class="reservation-form-card reveal" data-reveal="right">
+          <form id="reservationForm" class="res-form" novalidate>
+            <div class="form-header">
+              <h3>Request an Evening Seating</h3>
+              <span class="demo-pill">Interactive Frontend Demo</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guestName">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="e.g. Julian Vance"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="guestNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="guestPhone">Phone Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="guestPhone"
+                  name="guestPhone"
+                  placeholder="e.g. +1 (212) 555-0148"
+                  autocomplete="tel"
+                  required
+                >
+                <span class="field-error" id="guestPhoneError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row-three">
+              <div class="form-group">
+                <label for="resDate">Preferred Date <span aria-hidden="true">*</span></label>
+                <input type="date" id="resDate" name="resDate" required>
+                <span class="field-error" id="resDateError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="resTime">Seating Time <span aria-hidden="true">*</span></label>
+                <select id="resTime" name="resTime" required>
+                  <option value="">Select time</option>
+                  <option value="17:30">17:30 · First Seating</option>
+                  <option value="18:30">18:30 · Early Evening</option>
+                  <option value="19:30">19:30 · Prime Salon</option>
+                  <option value="20:30">20:30 · Candlelit</option>
+                  <option value="21:30">21:30 · Late Tasting</option>
+                </select>
+                <span class="field-error" id="resTimeError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="guestCount">Guests <span aria-hidden="true">*</span></label>
+                <select id="guestCount" name="guestCount" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests (Chef's Table)</option>
+                  <option value="8">8 Guests (Private Salon)</option>
+                </select>
+                <span class="field-error" id="guestCountError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="resSeating">Dining Preference (Optional)</label>
+              <select id="resSeating" name="resSeating">
+                <option value="Main Dining Salon">Main Dining Salon</option>
+                <option value="Chef's Tasting Counter">Chef's Tasting Counter</option>
+                <option value="Sommelier Cellar Alcove">Sommelier Cellar Alcove</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">
+              <span>Confirm Request Preview</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+
+            <p class="form-disclaimer">
+              Frontend demonstration only — submitting this form previews a confirmation card locally and does not place a real booking.
+            </p>
+          </form>
+
+          <!-- Confirmation Card (hidden until valid submit) -->
+          <div id="reservationSuccess" class="res-confirmation" hidden aria-live="polite">
+            <div class="confirmation-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                <circle cx="24" cy="24" r="22" stroke="#C9A45C" stroke-width="1.2"/>
+                <path d="M15 24.5L21 30.5L33 18.5" stroke="#C9A45C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="section-eyebrow">Preview Confirmed</span>
+            <h3>Thank You, <span id="confirmName">Guest</span></h3>
+            <p class="confirmation-summary" id="confirmDetails"></p>
+            <div class="confirmation-notice">
+              <strong>Demo Notice:</strong> This is a frontend interface demonstration only. No actual reservation has been created, transmitted, or stored on a server.
+            </div>
+            <button type="button" id="resetReservation" class="btn btn-gold-outline btn-sm">
+              Modify Request
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="section testimonials-section section-alt">
+      <div class="container">
+        <header class="section-header reveal" data-reveal="up">
+          <span class="section-eyebrow">Acclaim &amp; Voices</span>
+          <h2 class="section-title">Discerning <span class="text-gold-italic">Impressions</span></h2>
+        </header>
+
+        <div class="testimonial-slider reveal" data-reveal="up" aria-roledescription="carousel" aria-label="Guest Testimonials">
+          <div class="slider-viewport">
+            <div class="slider-track" id="testimonialTrack">
+              <!-- Slide 1 -->
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “The Miyazaki Wagyu and smoked cauliflower scallop are among the most poised plates served in Manhattan this decade. Impeccable pacing from first amuse-bouche to final mignardise.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-monogram" aria-hidden="true">EC</span>
+                  <div>
+                    <cite class="author-name">Eleanor Sterling</cite>
+                    <span class="author-role">Senior Dining Critic · Haute Table Review</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “An extraordinary study in quiet luxury. The sommelier’s 2013 Blanc de Blancs pairing beside the poached Maine lobster felt effortlessly transcendent.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-monogram" aria-hidden="true">MD</span>
+                  <div>
+                    <cite class="author-name">Marcus Delacroix</cite>
+                    <span class="author-role">Collector &amp; Patron · Paris / New York</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “Sitting at the Chef’s Counter feels like watching chamber music. Every movement is serene, unhurried, and deeply intentional. Unforgettable hospitality.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-monogram" aria-hidden="true">SK</span>
+                  <div>
+                    <cite class="author-name">Sora Takahashi</cite>
+                    <span class="author-role">Architectural Designer · Tokyo</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Slide 4 -->
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “From the warm amber glow of the dining salon to the Wildflower Honey Mille-Feuille, AURÉLIA delivers theatre without pretension. Our anniversary evening was perfection.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-monogram" aria-hidden="true">VA</span>
+                  <div>
+                    <cite class="author-name">Victoria &amp; Arthur Bennett</cite>
+                    <span class="author-role">Private Dining Guests · London</span>
+                  </div>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button type="button" class="slider-btn" id="prevTestimonial" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </button>
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Choose testimonial slide"></div>
+            <button type="button" class="slider-btn" id="nextTestimonial" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-details reveal" data-reveal="left">
+          <span class="section-eyebrow">Visit &amp; Concierge</span>
+          <h2 class="section-title">Find Us in <span class="text-gold-italic">SoHo</span></h2>
+          <img src="assets/icons/ornament.svg" alt="" class="section-ornament" width="160" height="16" aria-hidden="true">
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 21s-7-6.2-7-11.5a7 7 0 1114 0C19 14.8 12 21 12 21z"/>
+                  <circle cx="12" cy="9.5" r="2.5"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Address (Placeholder)</h3>
+                <p>214 Mercer Street, SoHo<br>New York, NY 10012</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 2.9a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.9.3 1.9.6 2.9.7a2 2 0 011.7 2z"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Concierge Desk (Placeholder)</h3>
+                <p><a href="tel:+12125550194">+1 (212) 555-0194</a><br><span class="text-muted">concierge@aurelia-dining.example</span></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3.5 2"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Opening Hours</h3>
+                <p>
+                  Tue – Thu: 17:30 – 22:30<br>
+                  Fri – Sat: 17:00 – 23:30<br>
+                  Sunday Salon: 17:00 – 21:30 · Mon: Closed
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <span class="social-label">Follow AURÉLIA</span>
+            <div class="social-links">
+              <a href="#contact" class="social-link" aria-label="AURÉLIA on Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+                </svg>
+              </a>
+              <a href="#contact" class="social-link" aria-label="AURÉLIA on Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M15 3h-3a4 4 0 00-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 011-1h3V3z"/>
+                </svg>
+              </a>
+              <a href="#contact" class="social-link" aria-label="AURÉLIA on X">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 4l16 16M20 4L4 20"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card-visual reveal" data-reveal="right">
+          <div class="location-showcase">
+            <img
+              src="assets/images/about-interior.jpg"
+              alt="Private dining alcove at AURÉLIA SoHo"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="location-card-overlay">
+              <span class="location-pin">SoHo Historic District</span>
+              <h3>Private Dining &amp; Valet</h3>
+              <p>Discreet private salon available for up to 14 guests with custom sommelier cellar flights and evening valet service at our Mercer Street entrance.</p>
+              <a href="#reservation" class="btn btn-gold btn-sm">Inquire &amp; Reserve</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo" aria-label="Back to top — AURÉLIA">
+          <img src="assets/icons/crest.svg" alt="" width="44" height="44" aria-hidden="true">
+          <span class="brand-text">
+            <span class="brand-name">AURÉLIA</span>
+            <span class="brand-origin">Haute Gastronomie</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          An intimate contemporary tasting room celebrating seasonal terroir, fire, and quiet hospitality in the heart of SoHo.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Philosophy</a></li>
+          <li><a href="#menu">Seasonal Menu</a></li>
+          <li><a href="#specials">Chef's Special</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Experience</h3>
+        <ul class="footer-links">
+          <li><a href="#gallery">Visual Gallery</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+          <li><a href="#testimonials">Guest Acclaim</a></li>
+          <li><a href="#contact">Contact &amp; Hours</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Evening Service</h3>
+        <p class="footer-hours">
+          Tuesday – Thursday: 17:30 – 22:30<br>
+          Friday – Saturday: 17:00 – 23:30<br>
+          Sunday Salon: 17:00 – 21:30<br>
+          Monday: Closed
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="currentYear">2026</span> AURÉLIA Haute Gastronomie. All rights reserved. Frontend concept showcase.</p>
+      <a href="#home" class="back-to-top" aria-label="Return to top">
+        <span>Back to Top</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 19V5M6 11l6-6 6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption class="lightbox-meta">
+          <div>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxCaption"></p>
+          </div>
+          <span id="lightboxCounter" class="lightbox-counter">1 / 6</span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
